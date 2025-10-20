@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-community
+langchain-core
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu==1.11.0
+chromadb
